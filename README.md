@@ -6,9 +6,9 @@ Install the shared Core context, research context, and research skills into the 
 
 Run from the root of the project where you want the files:
 
-    npx @ai-agent-context/agent-context-research
+    npx --package="git+https://github.com/AI-Agent-Context/agent-context-research.git#main" -- agent-context-research
 
-npm installs Core as a dependency, so you do not need to install Core separately. The command copies:
+The command downloads Research and its Core dependency from GitHub. Use `npx.cmd` in PowerShell if script execution is disabled. The command copies:
 
 - `GLOBAL_WORKING_CONTEXT.md` from Core into the project root.
 - `RESEARCH_CONTEXT.md` into the project root.
@@ -33,7 +33,7 @@ At the start of each session, load or attach `GLOBAL_WORKING_CONTEXT.md`. For ac
 
 To put skills under `skills/` instead of `.agents/skills/`, run:
 
-    npx @ai-agent-context/agent-context-research --target portable
+    npx --package="git+https://github.com/AI-Agent-Context/agent-context-research.git#main" -- agent-context-research --target portable
 
 The context files remain in the project root.
 
@@ -43,8 +43,8 @@ The installer never overwrites project files or skill directories. It reuses `GL
 
 ## Install only Core
 
-To copy only the shared Global Working Context, run:
+To install the shared Global Working Context as user-level instructions, run:
 
-    npx @ai-agent-context/agent-context-core
+    npx --package="git+https://github.com/AI-Agent-Context/agent-context-core.git#main" -- agent-context-core
 
 This does not install `RESEARCH_CONTEXT.md` or research skills.
