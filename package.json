@@ -23,6 +23,6 @@
     "access": "public"
   },
   "dependencies": {
-    "@ai-agent-context/agent-context-core": ">=0.2.0"
+    "@ai-agent-context/agent-context-core": "git+https://github.com/AI-Agent-Context/agent-context-core.git#main"
   }
 }
