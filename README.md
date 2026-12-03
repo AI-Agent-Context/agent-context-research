@@ -8,7 +8,7 @@ Run from the root of the project where you want the files:
 
     npx.cmd --package="git+https://github.com/AI-Agent-Context/agent-context-research.git#main" -- agent-context-research
 
-The command downloads Research from GitHub. Before this PR is merged, replace #main in the Research URL with #install-from-github. Its Core dependency is also fetched from GitHub at git+https://github.com/AI-Agent-Context/agent-context-core.git#main, as declared in package.json. The command copies:
+The command downloads Research from GitHub. Before this PR is merged, replace #main in the Research URL with #install-from-github. Its Core dependency is fetched from git+https://github.com/AI-Agent-Context/agent-context-core.git#main, as declared in package.json. The command copies:
 
 - `GLOBAL_WORKING_CONTEXT.md` from Core into the project root.
 - `RESEARCH_CONTEXT.md` into the project root.
