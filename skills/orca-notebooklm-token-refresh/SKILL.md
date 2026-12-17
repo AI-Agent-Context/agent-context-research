@@ -1,9 +1,9 @@
 ---
-name: notebooklm-token-refresh
-description: Refresh Orca's NotebookLM MCP bearer token after a 401, then retry the failed call once.
+name: orca-notebooklm-token-refresh
+description: Help Orca recover NotebookLM MCP access after a 401 by copying a fresh Google ADC Bearer token for its Authorization header.
 ---
 
-# NotebookLM Token Refresh
+# Orca NotebookLM Token Refresh
 
 Use this skill only when an Orca call to the NotebookLM MCP server returns `401 Unauthorized`.
 
